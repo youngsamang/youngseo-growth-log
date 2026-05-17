@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Youngseo Lee | AI-curious Civil Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Back to top">Youngseo Lee</a>
+      <nav aria-label="Main sections">
+        <a href="#about">About</a>
+        <a href="#resume">Resume</a>
+        <a href="#diary">Growth Diary</a>
+        <a href="#ai-playground">AI Playground</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Civil Engineering · AI Curiosity · Everyday Growth</p>
+          <h1 id="page-title">Hi, I’m Youngseo — a civil engineer in training, AI-curious builder, and people-loving traveler.</h1>
+          <p class="intro">
+            I’m a construction job seeker with a civil engineering base, a quality-and-safety mindset,
+            and a very real soft spot for travel, good people, and cute little things. These days, I’m
+            learning by building with Codex, Claude Code, and whatever AI tool makes me think, “wait,
+            I can actually make this?”
+          </p>
+          <div class="chip-row" aria-label="Youngseo identity tags">
+            <span>Civil Engineering</span>
+            <span>AI Curious</span>
+            <span>Travel</span>
+            <span>People</span>
+            <span>Cute Things</span>
+            <span>Codex Logs</span>
+          </div>
+          <div class="actions">
+            <button class="button primary" type="button" data-scroll-target="#diary">Read the diary</button>
+            <button class="button secondary" type="button" data-scroll-target="#resume">See resume</button>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Profile snapshot">
+          <img src="assets/profile.jpg" alt="Youngseo Lee profile portrait">
+          <div class="profile-text">
+            <p>Currently building</p>
+            <strong>A casual resume that grows with me</strong>
+            <span>Civil engineering · AI tools · tiny public wins</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">A friendly builder with a civil-engineering backbone.</h2>
+        </div>
+        <div class="about-layout">
+          <p class="lead">
+            I like learning in public, but curated. I want this page to feel like a small room where
+            my resume, travel-ish personality, AI experiments, and daily growth notes can sit together
+            without becoming too stiff.
+          </p>
+          <div class="values">
+            <article>
+              <span>01</span>
+              <h3>People first</h3>
+              <p>I enjoy meeting people, asking questions, and turning conversations into real momentum.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Built from the field</h3>
+              <p>My civil engineering path taught me to care about safety, quality, details, and responsibility.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Curious about AI</h3>
+              <p>I’m not an AI major, but I’m actively using AI tools to code, write, organize, and build.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section resume-section" id="resume" aria-labelledby="resume-title">
+        <div class="section-heading">
+          <p class="eyebrow">Resume</p>
+          <h2 id="resume-title">The credible part, still in my own voice.</h2>
+        </div>
+        <div class="resume-grid">
+          <article class="resume-card highlight">
+            <h3>Civil engineering base</h3>
+            <p>Chungnam National University, Civil Engineering. GPA 3.72 / 4.5, with a focus on structures, safety, quality, and the built environment.</p>
+          </article>
+          <article class="resume-card">
+            <h3>Global field experience</h3>
+            <p>Exchange student at Boise State University and quality-control intern at TI Fluid Systems USA, supporting Hyundai and Kia customer programs.</p>
+          </article>
+          <article class="resume-card">
+            <h3>Quality and safety mindset</h3>
+            <p>Worked with quality alerts, ERP-based defect tracking, AI vision inspection, sample verification, and public infrastructure field checks.</p>
+          </article>
+          <article class="resume-card">
+            <h3>Licenses and language</h3>
+            <p>Civil Engineer, Construction Safety Engineer, Construction Materials Testing Engineer, CAD-related civil drafting license, TOEIC 885, OPIc IH.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section diary-section" id="diary" aria-labelledby="diary-title">
+        <div class="section-heading">
+          <p class="eyebrow">Growth Diary</p>
+          <h2 id="diary-title">A casual feed of what I made, learned, and tried.</h2>
+        </div>
+        <div class="diary-toolbar" aria-label="Diary filters">
+          <button class="filter-button active" type="button" data-filter="All">All</button>
+          <button class="filter-button" type="button" data-filter="AI">AI</button>
+          <button class="filter-button" type="button" data-filter="Code">Code</button>
+          <button class="filter-button" type="button" data-filter="Civil">Civil</button>
+          <button class="filter-button" type="button" data-filter="Travel">Travel</button>
+          <button class="filter-button" type="button" data-filter="Life">Life</button>
+        </div>
+        <div class="feed-grid" id="growthFeed" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No public entries yet. Draft first, approve later, grow gently.</p>
+      </section>
+
+      <section class="section ai-section" id="ai-playground" aria-labelledby="ai-title">
+        <div class="section-heading">
+          <p class="eyebrow">AI Playground</p>
+          <h2 id="ai-title">How I want my Codex logs to work.</h2>
+        </div>
+        <div class="workflow">
+          <article>
+            <span>Draft</span>
+            <h3>Codex summarizes the session</h3>
+            <p>At the end of a work session, Codex creates a private draft with what I built, learned, and want to remember.</p>
+          </article>
+          <article>
+            <span>Approve</span>
+            <h3>I curate the public version</h3>
+            <p>The raw conversation stays private. Only cleaned-up reflections, artifacts, and tags can become public.</p>
+          </article>
+          <article>
+            <span>Publish</span>
+            <h3>The feed updates from JSON</h3>
+            <p>An approved draft is converted into a public entry in <code>data/growth-log.json</code>.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">I’m building this little corner of the internet one entry at a time.</h2>
+        <p>
+          This page is intentionally casual: part resume, part diary, part AI experiment log.
+          The goal is to make my growth visible without publishing anything too private.
+        </p>
+        <a class="button primary" href="https://github.com/youngsamang">GitHub</a>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

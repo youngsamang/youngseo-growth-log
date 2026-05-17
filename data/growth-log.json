@@ -1,0 +1,86 @@
+[
+  {
+    "id": "2026-05-17-ai-assisted-portfolio",
+    "date": "2026-05-17",
+    "title": "Built my first AI-assisted portfolio page",
+    "mood": "curious and proud",
+    "summary": "I turned my first intro page into a more personal portfolio with Codex, then started shaping it into a casual growth diary.",
+    "built": [
+      "English intro page",
+      "Interactive growth diary layout",
+      "Public/private logging plan"
+    ],
+    "learned": [
+      "Static sites can feel personal with a little JavaScript",
+      "Curated public logs are safer than raw AI chat logs"
+    ],
+    "tools": [
+      "Codex",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "tags": [
+      "AI",
+      "Code",
+      "Portfolio"
+    ],
+    "artifacts": [
+      {
+        "label": "GitHub profile",
+        "href": "https://github.com/youngsamang"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-17-civil-ai-bridge",
+    "date": "2026-05-17",
+    "title": "Started connecting civil engineering with AI tools",
+    "mood": "experimental",
+    "summary": "I am not an AI major, but I want to use AI like a practical toolbox for writing, coding, organizing, and learning faster.",
+    "built": [
+      "AI Playground section",
+      "Draft-first logging workflow"
+    ],
+    "learned": [
+      "A portfolio can show direction before everything is finished",
+      "Civil engineering experience can pair naturally with AI-assisted building"
+    ],
+    "tools": [
+      "Codex",
+      "Claude Code",
+      "Notion"
+    ],
+    "tags": [
+      "AI",
+      "Civil",
+      "Life"
+    ],
+    "artifacts": []
+  },
+  {
+    "id": "2026-05-17-soft-side",
+    "date": "2026-05-17",
+    "title": "Made the resume feel more like me",
+    "mood": "warm",
+    "summary": "I wanted the page to say more than certificates and internships. Travel, people, and cute things are part of the story too.",
+    "built": [
+      "Casual identity chips",
+      "People-first about section"
+    ],
+    "learned": [
+      "A job-seeking page can still sound human",
+      "Small personality details make technical stories easier to remember"
+    ],
+    "tools": [
+      "Codex",
+      "Notion"
+    ],
+    "tags": [
+      "Life",
+      "Travel",
+      "Portfolio"
+    ],
+    "artifacts": []
+  }
+]
